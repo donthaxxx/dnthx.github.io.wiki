@@ -1,0 +1,1 @@
+# bazd szajba anyadat
